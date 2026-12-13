@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Janani Vijayakumar – Data Scientist</title>
+<meta name="claude:search" content="Animated, futuristic portfolio of Janani Vijayakumar, a data scientist and GenAI engineer. A live neural-network background, animated impact numbers, a Databricks Genie question-to-SQL demo, experience timeline, projects, skills, and certifications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070B1A;--bg2:#0E1530;--surface:rgba(20,28,60,.62);--ink:#EAF0FF;--muted:#9AA8CC;--line:rgba(130,150,255,.22);--a:#6EE7FF;--b:#9B7BFF;--glow:rgba(110,231,255,.18);--node:110,231,255;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F4F7FF;--bg2:#E6ECFF;--surface:rgba(255,255,255,.75);--ink:#121A33;--muted:#4D5A7C;--line:rgba(60,80,200,.22);--a:#0A7EA4;--b:#5B3FD6;--glow:rgba(91,63,214,.14);--node:60,80,200;color-scheme:light}}
+:root[data-theme="light"]{--bg:#F4F7FF;--bg2:#E6ECFF;--surface:rgba(255,255,255,.75);--ink:#121A33;--muted:#4D5A7C;--line:rgba(60,80,200,.22);--a:#0A7EA4;--b:#5B3FD6;--glow:rgba(91,63,214,.14);--node:60,80,200;color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;background:radial-gradient(40% 40% at 20% 20%,var(--glow),transparent 70%),radial-gradient(35% 35% at 80% 70%,rgba(155,123,255,.16),transparent 70%);animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--a),var(--b));z-index:20}
+main,header,footer{position:relative;z-index:1}
+h1,h2,h3{font-family:Sora,"IBM Plex Sans",system-ui,sans-serif;margin:0;line-height:1.1}
+a{color:var(--a)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{min-height:92vh;display:flex;align-items:center;padding:72px 0 40px}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--surface);backdrop-filter:blur(10px);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 var(--a);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+h1{font-size:clamp(44px,9.5vw,104px);font-weight:700;letter-spacing:-.035em;margin:26px 0 8px;background:linear-gradient(100deg,var(--ink) 30%,var(--a) 62%,var(--b));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 9s ease-in-out infinite alternate}
+@keyframes sheen{to{background-position:100% 0}}
+h1 span{display:inline-block;opacity:0;transform:translateY(40px) rotateX(70deg);animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.type{font:500 clamp(20px,3.4vw,32px)/1.3 Sora,sans-serif;min-height:1.4em}
+.type i{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{color:var(--muted);max-width:40em;margin:16px 0 0;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;background:var(--surface);backdrop-filter:blur(10px);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px var(--glow)}
+.btn.p{background:linear-gradient(100deg,var(--a),var(--b));color:#050816;border:0}
+section{padding:84px 0}
+h2{font-size:clamp(30px,4.6vw,48px);font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--muted);margin:0 0 36px;max-width:42em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;backdrop-filter:blur(12px);position:relative;overflow:hidden}
+.spot::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.spot:hover::before{opacity:1}
+.num{font:700 clamp(40px,6vw,60px)/1 Sora,sans-serif;background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.card .lab{color:var(--muted);margin-top:8px;font-size:16px}
+.demo{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{font:inherit;font-size:15px;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s}
+.chip[aria-pressed="true"]{background:linear-gradient(100deg,var(--a),var(--b));color:#050816;border-color:transparent}
+pre{margin:0;font:400 14px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;min-height:128px;color:var(--ink)}
+.bars{display:flex;align-items:flex-end;gap:12px;height:170px;margin-top:6px}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;font-size:13px;color:var(--muted);height:100%}
+.bar b{display:block;width:100%;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--a),var(--b));height:0;transition:height .9s cubic-bezier(.2,.8,.2,1)}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl .fill{position:absolute;left:8px;top:6px;width:2px;height:0;background:linear-gradient(var(--a),var(--b));box-shadow:0 0 12px var(--a)}
+.job{position:relative;margin-bottom:22px}
+.job::before{content:"";position:absolute;left:-33px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--a);box-shadow:0 0 14px var(--a)}
+.when{font-size:14px;color:var(--a);margin-bottom:6px}
+.job h3{font-size:21px;margin-bottom:8px}
+.job p{margin:0 0 8px;color:var(--muted);max-width:64ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.work h3{font-size:20px;margin-bottom:10px}
+.work p{margin:0;color:var(--muted);font-size:16px}
+.work .k{margin-top:14px;font:500 14px Sora,sans-serif;color:var(--a)}
+.rail{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);margin:10px 0}
+.track{display:flex;gap:12px;width:max-content;animation:slide 38s linear infinite}
+.rail.rev .track{animation-direction:reverse;animation-duration:46s}
+.rail:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.track span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 18px;white-space:nowrap}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.certs .card{padding:22px}
+.certs b{display:block;font:500 17px/1.3 Sora,sans-serif;margin-bottom:6px}
+.certs small{color:var(--muted)}
+.mail{display:inline-block;font:700 clamp(26px,5.6vw,56px)/1.15 Sora,sans-serif;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--a);word-break:break-all}
+.mail:hover{color:var(--a)}
+footer{padding:40px 0 70px;color:var(--muted)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:760px){.demo{grid-template-columns:1fr}.wrap{padding:0 20px}section{padding:60px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}h1 span,.rv{opacity:1;transform:none}.bar b{height:var(--h)!important}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas><div class="aurora" aria-hidden="true"></div><div id="prog"></div>
+<header class="hero"><div class="wrap">
+<div class="pill"><span class="dot"></span>Now building Genie agents for Visa</div>
+<h1 id="name" aria-label="Janani Vijayakumar">Janani Vijayakumar</h1>
+<div class="type" aria-live="off"><span id="typed"></span><i></i></div>
+<p class="lede">Data scientist with two years of production work in conversational BI, forecasting, and LLM agents. I make data answer in plain English, and I make the answers hold up against the source.</p>
+<div class="links"><a class="btn p" href="mailto:jananish09@gmail.com">Email me</a><a class="btn" href="#demo">Try the demo</a><a class="btn" href="#work">See my work</a></div>
+</div></header>
+
+<main>
+<section><div class="wrap">
+<div class="stats">
+<div class="card spot rv"><div class="num" data-to="25" data-suf="%">0</div><div class="lab">better forecast accuracy on monthly demand</div></div>
+<div class="card spot rv"><div class="num" data-to="95" data-suf="%">0</div><div class="lab">less manual build planning effort</div></div>
+<div class="card spot rv"><div class="num" data-to="40" data-pre="30–" data-suf="%">0</div><div class="lab">higher capacity utilization</div></div>
+<div class="card spot rv"><div class="num" data-to="4" data-suf="">0</div><div class="lab">Databricks certifications</div></div>
+</div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+<h2 class="rv">Ask the data</h2>
+<p class="sub rv">Pick a question. A Genie agent reads the metric view, writes the query, and returns a chart. This is an illustrative example on a sample retail dataset.</p>
+<div class="demo rv">
+<div class="card"><div class="chips" id="chips"></div><pre id="sql" aria-live="polite"></pre></div>
+<div class="card"><div class="bars" id="bars"></div><p class="note">Bar heights are illustrative, not real figures.</p></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="rv">Experience</h2>
+<div class="tl" id="tl"><div class="fill" id="fill"></div>
+<div class="job rv"><div class="when">Sep 2026 – now</div><h3>Data Scientist, HashedIn by Deloitte</h3><p>Data science lead and Databricks Genie expert on a Visa engagement. I design Unity Catalog metric views, build a Genie agent for each use case, and validate every answer against the source dashboards with benchmark sets.</p><div class="tags"><span>Genie</span><span>Metric views</span><span>Unity Catalog</span><span>Benchmarks</span></div></div>
+<div class="job rv"><div class="when">May 2025 – Aug 2026</div><h3>Associate Data Analyst – Data Scientist, Wavicle Data Solutions</h3><p>Automated monthly demand forecasting, shipped a production build-planning engine, migrated enterprise data from Microsoft Fabric to SQL Server, and built LLM procurement and web-scraping agents.</p><div class="tags"><span>Azure ML</span><span>MLflow</span><span>LangChain</span><span>SQL Server</span></div></div>
+<div class="job rv"><div class="when">Dec 2024 – May 2025</div><h3>Data Science Intern, Wavicle Data Solutions</h3><p>Built preprocessing, training, and evaluation pipelines for a forecasting accelerator in Azure ML Studio.</p></div>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2 class="rv">Selected work</h2>
+<div class="grid">
+<article class="card spot work rv"><h3>Conversational BI with Genie</h3><p>Metric views act as a governed semantic layer. Genie agents get tuned instructions, SQL examples, and synonyms, then are tested against the dashboards they replace.</p><div class="k">Databricks · Unity Catalog</div></article>
+<article class="card spot work rv"><h3>Demand forecasting</h3><p>ARIMA and SARIMA with exogenous variables on Azure ML, with MLflow tracking, versioning, and YAML CI/CD for stable monthly runs.</p><div class="k">About 25% better accuracy</div></article>
+<article class="card spot work rv"><h3>Build planning engine</h3><p>Turns raw operational data into dynamic production schedules for manufacturing teams.</p><div class="k">About 95% less manual effort</div></article>
+<article class="card spot work rv"><h3>Procurement assistant</h3><p>An LLM agent on Databricks and LangChain reads supplier data, BOMs, and pricing history. A custom MLflow supplier scoring model ranks suppliers with confidence.</p><div class="k">Multi-agent · RAG</div></article>
+<article class="card spot work rv"><h3>Multi-layer scraping agents</h3><p>Static, dynamic, and fallback layers that raised extraction accuracy across very different websites and cut manual intervention.</p><div class="k">Agentic AI</div></article>
+<article class="card spot work rv"><h3>Self-serve BI app</h3><p>Upload a CSV or Excel file and get an AI-built dashboard with KPIs, charts, and natural-language Q&amp;A. A plain-English builder edits charts through a CRUD engine.</p><div class="k">LLM-generated Pandas</div></article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap"><h2 class="rv">Toolbox</h2></div>
+<div class="rail"><div class="track" id="t1"></div></div>
+<div class="rail rev"><div class="track" id="t2"></div></div>
+</section>
+
+<section id="certs"><div class="wrap">
+<h2 class="rv">Certifications</h2>
+<div class="certs">
+<div class="card rv"><b>Databricks Data Analyst Associate</b><small>2026 – 2028</small></div>
+<div class="card rv"><b>Databricks Generative AI Engineer Associate</b><small>2026 – 2028</small></div>
+<div class="card rv"><b>Databricks Machine Learning Associate</b><small>Mar 2026 – Mar 2028</small></div>
+<div class="card rv"><b>Databricks Data Engineer Associate</b><small>Mar 2026 – Mar 2028</small></div>
+<div class="card rv"><b>Generative AI with Google Cloud</b><small>Google Cloud Skills Boost, 2025</small></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="rv">Let's talk</h2>
+<p class="sub rv">Open to conversations about conversational BI, forecasting, and GenAI systems.</p>
+<a class="mail rv" href="mailto:jananish09@gmail.com">jananish09@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="wrap">Chennai, Tamil Nadu</div></footer>
+
+<script>
+(function(){
+var RM=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var $=function(s){return document.querySelector(s)};
+/* name letters */
+var n=$("#name"),t=n.textContent;n.textContent="";
+t.split("").forEach(function(c,i){var s=document.createElement("span");s.textContent=c===" "?"\u00A0":c;s.style.animationDelay=(RM?0:i*45)+"ms";s.setAttribute("aria-hidden","true");n.appendChild(s)});
+/* typed roles */
+var roles=["Conversational BI on Databricks Genie","Forecasting that ships to production","LLM agents that finish the job"],ri=0,ci=0,del=false,el=$("#typed");
+function tick(){var w=roles[ri];if(RM){el.textContent=w;return}
+ci+=del?-1:1;el.textContent=w.slice(0,ci);var d=del?25:55;
+if(!del&&ci===w.length){del=true;d=1600}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=300}
+setTimeout(tick,d)}
+tick();
+/* network canvas */
+var cv=$("#net"),cx=cv.getContext("2d"),W,H,P=[],m={x:-999,y:-999},dpr=Math.min(devicePixelRatio||1,2);
+function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+var N=W<700?38:78;P=[];for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})}
+size();addEventListener("resize",size);
+addEventListener("pointermove",function(e){m.x=e.clientX;m.y=e.clientY});
+function frame(){var rgb=getComputedStyle(document.documentElement).getPropertyValue("--node").trim();cx.clearRect(0,0,W,H);
+for(var i=0;i<P.length;i++){var p=P[i];
+if(!RM){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+var dx=m.x-p.x,dy=m.y-p.y,d=Math.sqrt(dx*dx+dy*dy);if(d<160){p.x+=dx*.012;p.y+=dy*.012}}
+cx.fillStyle="rgba("+rgb+",.85)";cx.beginPath();cx.arc(p.x,p.y,1.8,0,6.283);cx.fill();
+for(var j=i+1;j<P.length;j++){var q=P[j],a=p.x-q.x,b=p.y-q.y,dd=Math.sqrt(a*a+b*b);
+if(dd<130){cx.strokeStyle="rgba("+rgb+","+(.28*(1-dd/130))+")";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}}
+if(!RM)requestAnimationFrame(frame)}
+frame();
+/* progress + timeline fill */
+var prog=$("#prog"),tl=$("#tl"),fill=$("#fill");
+function onScroll(){var h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+"%";
+var r=tl.getBoundingClientRect(),f=Math.max(0,Math.min(1,(innerHeight*.7-r.top)/r.height));fill.style.height="calc((100% - 12px) * "+f+")"}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+/* reveal + counters */
+function count(e){var to=+e.dataset.to,pre=e.dataset.pre||"",suf=e.dataset.suf||"",t0=null;
+function s(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1500),v=Math.round(to*(1-Math.pow(1-k,3)));e.textContent=pre+v+suf;if(k<1)requestAnimationFrame(s)}
+if(RM){e.textContent=pre+to+suf}else requestAnimationFrame(s)}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");var c=x.target.querySelector("[data-to]");if(c&&!c.done){c.done=1;count(c)}io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+/* spotlight */
+document.querySelectorAll(".spot").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+/* demo */
+var Q=[
+{q:"Total sales by region",sql:"SELECT region,\n  MEASURE(total_sales)\nFROM superstore_metrics\nGROUP BY region",L:["West","East","Central","South"],H:[88,76,56,42]},
+{q:"Profit margin by category",sql:"SELECT category,\n  MEASURE(profit_margin)\nFROM superstore_metrics\nGROUP BY category",L:["Tech","Office","Furniture"],H:[78,60,34]},
+{q:"Top 5 customers by sales",sql:"SELECT customer_name,\n  MEASURE(total_sales)\nFROM superstore_metrics\nGROUP BY customer_name\nORDER BY 2 DESC LIMIT 5",L:["#1","#2","#3","#4","#5"],H:[92,81,70,62,51]}];
+var chips=$("#chips"),pre=$("#sql"),bars=$("#bars"),run=0;
+function show(i){var id=++run;[].forEach.call(chips.children,function(c,j){c.setAttribute("aria-pressed",j===i?"true":"false")});
+var d=Q[i];bars.innerHTML="";d.L.forEach(function(l,k){var b=document.createElement("div");b.className="bar";var x=document.createElement("b");x.style.setProperty("--h",d.H[k]+"%");b.appendChild(x);b.appendChild(document.createTextNode(l));bars.appendChild(b)});
+function grow(){requestAnimationFrame(function(){requestAnimationFrame(function(){[].forEach.call(bars.querySelectorAll("b"),function(x){x.style.height=x.style.getPropertyValue("--h")})})})}
+if(RM){pre.textContent=d.sql;grow();return}
+pre.textContent="";var k=0;(function ty(){if(id!==run)return;k+=2;pre.textContent=d.sql.slice(0,k);if(k<d.sql.length)setTimeout(ty,16);else grow()})()}
+Q.forEach(function(x,i){var c=document.createElement("button");c.className="chip";c.type="button";c.textContent=x.q;c.setAttribute("aria-pressed","false");c.addEventListener("click",function(){show(i)});chips.appendChild(c)});
+show(0);
+/* skills rails */
+function rail(id,a){var h="";for(var r=0;r<2;r++)a.forEach(function(s){h+="<span>"+s+"</span>"});$(id).innerHTML=h}
+rail("#t1",["Python","SQL","Databricks Genie","Unity Catalog","Metric views","MLflow","LangChain","Azure ML","Time series","RAG","Agentic AI"]);
+rail("#t2",["Power BI","Tableau","Statsmodels","Scikit-learn","Pandas","Docker","Git","AWS Bedrock","CI/CD","SQL Server","Prompt engineering"]);
+})();
+</script>
+</body>
+</html>
